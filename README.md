@@ -8,7 +8,7 @@ Wazuh, OpenVAS/Greenbone, Prometheus, node_exporter, Grafana, Ansible, Docker, L
 
 ### Projects
 
-- **[cyber-eye](https://github.com/igor-boenavides/cyber-eye)**: Open source network intrusion detection system using Isolation Forest to detect attacks without labeled data. Built as my undergraduate thesis (TCC), it reached 100% detection of ICMP Flood, SYN Flood and Port Scan with zero false positives in the test environment.
+- **[cyber-eye](https://github.com/igor-boenavides/cyber-eye)**: Open source network intrusion detection system using Isolation Forest to detect attacks without labeled data. Built as my undergraduate thesis, it reached 100% detection of ICMP Flood, SYN Flood and Port Scan with zero false positives in the test environment.
 - **[ha-monitoring-stack](https://github.com/igor-boenavides/ha-monitoring-stack)**: High-availability monitoring stack with Docker Compose, PostgreSQL failover and an Nginx load balancer.
 
 ### Contact
